@@ -4,8 +4,8 @@
 
 - **Live product URL:** https://ajaia-docs-h9fc.onrender.com (Render free tier; may take 30–60 s to wake after idling)
 - **Source code:** https://github.com/Fredjpl/ajaia-docs
-- **Walkthrough video:** see [`VIDEO_URL.txt`](VIDEO_URL.txt)
-- **Google Drive folder:** _TODO_
+- **Walkthrough video:** https://www.loom.com/share/6bb9b101533a46f68677dd7d38522a4e (also in [`VIDEO_URL.txt`](VIDEO_URL.txt))
+- **Google Drive:** https://drive.google.com/file/d/16BcrcHMXtc_Kv3HGDJCk-nYV9ZtxoR96/view?usp=sharing
 
 ## Test accounts (password `password123` for all)
 
