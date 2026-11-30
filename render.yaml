@@ -1,0 +1,8 @@
+# Render Blueprint — free web service built from the Dockerfile.
+# Free instances have an ephemeral disk: the SQLite file resets (and re-seeds) on redeploy/restart.
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: docker
+    plan: free
+    healthCheckPath: /
