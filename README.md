@@ -3,7 +3,8 @@
 A lightweight collaborative document editor: create, rename, and edit rich-text documents,
 import `.txt` / `.md` / `.docx` files, and share documents with other users as viewers or editors.
 
-**Live URL:** _TODO: add after deploying (see [Deployment](#deployment))_
+**Live URL:** https://ajaia-docs-h9fc.onrender.com (free tier: the first visit after ~15 min idle can take 30–60 s to wake up)  
+**Source:** https://github.com/Fredjpl/ajaia-docs
 
 ## Demo accounts
 

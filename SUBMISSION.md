@@ -2,7 +2,8 @@
 
 ## Links
 
-- **Live product URL:** _TODO_
+- **Live product URL:** https://ajaia-docs-h9fc.onrender.com (Render free tier; may take 30–60 s to wake after idling)
+- **Source code:** https://github.com/Fredjpl/ajaia-docs
 - **Walkthrough video:** see [`VIDEO_URL.txt`](VIDEO_URL.txt)
 - **Google Drive folder:** _TODO_
 
